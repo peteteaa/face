@@ -1,0 +1,6 @@
+deepface>=0.0.79
+opencv-python>=4.8.0
+pillow>=10.0.0
+tensorflow>=2.13.0
+tf-keras>=2.20.0
+
